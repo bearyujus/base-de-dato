@@ -1,0 +1,37 @@
+[
+    { id: 1, nombre: "The Legend of Zelda: Breath of the Wild", precio: 59.99, categoria: "Aventura" },
+    { id: 2, nombre: "God of War Ragnarök", precio: 69.99, categoria: "Acción" },
+    { id: 3, nombre: "FIFA 24", precio: 49.99, categoria: "Deportes" },
+    { id: 4, nombre: "Minecraft", precio: 29.99, categoria: "Sandbox" },
+    { id: 5, nombre: "Call of Duty: Modern Warfare II", precio: 69.99, categoria: "Shooter" },
+    { id: 6, nombre: "Elden Ring", precio: 59.99, categoria: "RPG" },
+    { id: 7, nombre: "Super Mario Odyssey", precio: 49.99, categoria: "Plataformas" },
+    { id: 8, nombre: "Red Dead Redemption 2", precio: 39.99, categoria: "Acción-Aventura" },
+               // 15 nuevos productos
+            // 3 de Deportes
+            { id: 9, nombre: "NBA 2K24", precio: 59.99, categoria: "Deportes" },
+            { id: 10, nombre: "UEFA Euro 2024", precio: 39.99, categoria: "Deportes" },
+            { id: 11, nombre: "Madden NFL 24", precio: 69.99, categoria: "Deportes" },
+            
+            // 3 de Acción
+            { id: 12, nombre: "Assassin's Creed Mirage", precio: 49.99, categoria: "Acción" },
+            { id: 13, nombre: "Devil May Cry 5", precio: 29.99, categoria: "Acción" },
+            { id: 14, nombre: "Doom Eternal", precio: 39.99, categoria: "Acción" },
+            
+            // 3 de Shooter
+            { id: 15, nombre: "Battlefield 2042", precio: 44.99, categoria: "Shooter" },
+            { id: 16, nombre: "Halo Infinite", precio: 59.99, categoria: "Shooter" },
+            { id: 17, nombre: "CS2 (Counter-Strike 2)", precio: 0, categoria: "Shooter" },
+            
+            // 3 de RPG
+            { id: 18, nombre: "Baldur's Gate 3", precio: 59.99, categoria: "RPG" },
+            { id: 19, nombre: "Final Fantasy XVI", precio: 69.99, categoria: "RPG" },
+            { id: 20, nombre: "Dragon Age: The Veilguard", precio: 54.99, categoria: "RPG" },
+            
+            // 2 de Plataformas
+            { id: 21, nombre: "Hollow Knight", precio: 14.99, categoria: "Plataformas" },
+            { id: 22, nombre: "Celeste", precio: 19.99, categoria: "Plataformas" },
+            
+            // 1 de Sandbox
+            { id: 23, nombre: "Terraria", precio: 9.99, categoria: "Sandbox" },
+];
